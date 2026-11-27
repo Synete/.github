@@ -11,6 +11,8 @@ We are at the beginning. Our first question is what makes a model reliable when 
 **Experiment 1** tested seven open models on the τ²-bench retail benchmark. A 1.7B agent-trained model tied a 284B mixture-of-experts model. It is one benchmark in one domain, and we say so.
 Code, prompts and every conversation: [Synete/tau2-retail-small-models-exp1](https://huggingface.co/datasets/Synete/tau2-retail-small-models-exp1)
 
+[Read the write-up](https://synete.com/research/exp1-small-models) · Code, prompts and every conversation: [Synete/tau2-retail-small-models-exp1](https://huggingface.co/datasets/Synete/tau2-retail-small-models-exp1)
+
 ### How we work
 
 - **Candidly.** Any result we publish will be one that others can check. The code and data go out with it.
