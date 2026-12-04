@@ -1,24 +1,27 @@
 # Synete
 
-**Intelligence, with understanding.**
+**Models trained in the work itself.**
 
-Synete is a new European AI lab. We are building general-purpose models of our own and aiming for the frontier. From Europe, for the world.
+Synete post-trains open models in simulated environments of regulated work. The aim is to match much larger models on those jobs, at a fraction of the cost, and to run privately on your infrastructure.
 
-### What we are working on
+### How we train
 
-We are at the beginning. Our first question is what makes a model reliable when it acts as an agent, and how much of that comes down to size.
+1. **Start from an open model.** Pretraining base models of our own is a later step.
+2. **Train it inside the work.** The model practises in a simulation of the job, with its tools and its written policy.
+3. **Keep what succeeds.** Successful attempts are kept and used to improve the model.
 
-**Experiment 1** tested seven open models on the τ²-bench retail benchmark. A 1.7B agent-trained model tied a 284B mixture-of-experts model. It is one benchmark in one domain, and we say so.
+### Early evidence
 
-[Read the write-up](https://synete.com/research/exp1-small-models) · Code, prompts and every conversation: [Synete/tau2-retail-small-models-exp1](https://huggingface.co/datasets/Synete/tau2-retail-small-models-exp1)
+**Experiment 1:** on tau2-bench retail, Liquid's LFM3 1.7B passed 78% (117 of 150) against 75% for the 284B DeepSeek V4 Flash. A statistical tie, at about a cent per passed task. One domain, on our own evaluation setup; not a leaderboard comparison.
+[Read the experiment](https://synete.com/research/exp1-small-models) · [Code and every conversation](https://huggingface.co/datasets/Synete/tau2-retail-small-models-exp1)
 
-### How we work
+Now: generating successful conversations in that environment, to post-train a small open model. No models released yet.
 
-- **Candidly.** Any result we publish will be one that others can check. The code and data go out with it.
-- **Independently.** We will train and run our own models, in Europe, on foundations we control.
+### Work with us
 
-### Join us
+- **Researchers and engineers** in post-training, reinforcement learning or simulated environments.
+- **Design partners** who run regulated operations and want to help build a realistic environment of their work.
 
-We are looking for founding researchers and engineers in pretraining, evaluation and agent reliability. There is no form. Write and tell us what you have built: **hello@synete.com**
+There is no form. A few lines about what you work on is enough: **hello@synete.com**
 
-[synete.com](https://synete.com) · [Hugging Face](https://huggingface.co/Synete)
+[synete.com](https://synete.com) · [Hugging Face](https://huggingface.co/Synete) · [X](https://x.com/SyneteAI)
